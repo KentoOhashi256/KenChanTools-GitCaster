@@ -1,0 +1,29 @@
+# KenChanTools GitCaster（Discord 通知） gitcaster-version: {{VERSION}}
+# Unity の「GitCaster」の画面が作るファイル。直すときは Unity の画面か出来事の表（events.csv）で直す。
+# PR の出来事は向き先のブランチの側で受け取り（pull_request_target）、PR のコードは取り出さない・動かさない。
+name: GitCaster
+
+on:
+{{ON}}
+
+permissions:
+  contents: read
+  issues: read
+  pull-requests: read
+
+jobs:
+  notify:
+    runs-on: {{RUNS_ON}}
+    timeout-minutes: 5
+    steps:
+      # どの出来事でも標準のブランチの写しを使う（レビューの出来事でも PR のファイルを使わない）
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          sparse-checkout: {{DIR}}
+          persist-credentials: false
+      - run: node {{DIR}}/notify.js {{DIR}}/events.csv
+        env:
+          GITCASTER_URLS: ${{ secrets.GITCASTER_URLS }}
+          GITCASTER_MEMBERS: ${{ secrets.GITCASTER_MEMBERS }}
+          GITHUB_TOKEN: ${{ github.token }}

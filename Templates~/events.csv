@@ -1,0 +1,163 @@
+﻿番号,送る,チャンネル,出来事,文面
+mine.review_requested,送る,自分の番,自分にレビューが頼まれた,👀 レビューお願い！ {番号} {件名}
+mine.ready_for_review,送らない,自分の番,頼まれていた PR がレビューできるようになった,🙌 レビューできるようになったよ！ {番号} {件名}
+mine.fixed_after_changes,送らない,自分の番,修正を頼んだ PR が直された,🔁 直してくれたみたい！ もう一度見てね {番号} {件名}
+mine.approved,送る,自分の番,自分の PR が承認された,✅ 承認されたよ！ {番号} {件名}
+mine.changes_requested,送る,自分の番,自分の PR に修正を頼まれた,⚠️ 修正お願い！ {番号} {件名}
+mine.reviewed,送る,自分の番,自分の PR にレビューのコメントが付いた,💬 レビューが付いたよ！ {番号} {件名}
+mine.merged,送らない,自分の番,自分の PR がマージされた,🎉 マージされたよ！ {番号} {件名}
+mine.closed,送らない,自分の番,自分の PR が取り下げられた,❌ 取り下げられちゃった… {番号} {件名}
+mine.pr_assigned,送る,自分の番,PR の担当になった,🙋 担当お願い！ {番号} {件名}
+mine.issue_assigned,送る,自分の番,Issue の担当になった,🙋 担当お願い！ {番号} {件名}
+mine.comment,送る,自分の番,自分が入っている会話にコメントが付いた,💬 {人}さんがコメントしたよ！ {番号} {本文}
+mine.mentioned,送る,自分の番,名前を呼ばれた,📣 {人}さんが呼んでるよ！ {番号} {本文}
+mine.issue_completed,送らない,自分の番,自分が入っている Issue が完了した,☑️ 完了したよ！ {番号} {件名}
+mine.issue_reopened,送らない,自分の番,自分が入っている Issue がまた開いた,🎫 また開いたよ！ {番号} {件名}
+mine.run_failed,送る,自分の番,自分の変更で自動処理が失敗した,❌ {処理}が失敗しちゃった…（{ブランチ}）
+mine.run_succeeded,送らない,自分の番,自分の変更で自動処理が成功した,✅ {処理}が成功したよ！（{ブランチ}）
+push:one,送る,チームの動き,コミットが1件届いた,📚 {人}さんが {ブランチ} にコミットしたよ: {件名}
+push:many,送る,チームの動き,コミットが何件か届いた,📚 {人}さんが {ブランチ} に{件数}件コミットしたよ: {件名} ほか
+push:forced,送る,チームの動き,履歴を書き換えて push した（GitHub だけ）,⚠️ {人}さんが {ブランチ} を強制で上書きしたよ
+create:branch,送らない,チームの動き,ブランチを作った,🌱 {人}さんが {ブランチ} ブランチを作ったよ
+create:tag,送らない,チームの動き,タグを作った,🏷️ {人}さんが {タグ} タグを付けたよ
+delete:branch,送らない,チームの動き,ブランチを消した,🧹 {人}さんが {ブランチ} ブランチを消したよ
+delete:tag,送らない,チームの動き,タグを消した,🧹 {人}さんが {タグ} タグを消したよ
+pull_request.opened:normal,送る,チームの動き,PR を作った,🔄 {人}さんが {番号} を作ったよ: {件名}
+pull_request.opened:draft,送る,チームの動き,下書きの PR を作った,📝 {人}さんが下書きの {番号} を作ったよ: {件名}
+pull_request.closed:merged,送る,チームの動き,PR をマージした,🎉 {番号} がマージされたよ！ {件名}
+pull_request.closed:closed,送る,チームの動き,PR をマージせずに閉じた,❌ {番号} が取り下げられちゃった: {件名}
+pull_request.reopened,送らない,チームの動き,PR を開き直した,🔄 {人}さんが {番号} を開き直したよ: {件名}
+pull_request.ready_for_review,送らない,チームの動き,下書きをやめてレビューできるようにした（GitHub だけ）,🙌 {番号} がレビューできるようになったよ: {件名}
+pull_request.converted_to_draft,送らない,チームの動き,PR を下書きに戻した（GitHub だけ）,📝 {番号} が下書きに戻ったよ: {件名}
+pull_request.synchronize,送らない,チームの動き,PR に新しいコミットを足した,📚 {人}さんが {番号} にコミットを足したよ: {件名}
+pull_request.edited:title,送らない,チームの動き,PR の件名を変えた,✏️ {人}さんが {番号} の件名を変えたよ: {件名}
+pull_request.edited:body,送らない,チームの動き,PR の本文を直した,✏️ {人}さんが {番号} の本文を直したよ: {件名}
+pull_request.edited:base,送らない,チームの動き,PR の向き先を変えた,↪️ {番号} の向き先が {ブランチ} に変わったよ: {件名}
+pull_request.review_requested:user,送る,チームの動き,レビューを人に頼んだ,👀 {人}さんが {相手}さんに {番号} のレビューを頼んだよ: {件名}
+pull_request.review_requested:team,送る,チームの動き,レビューをチームに頼んだ（GitHub だけ）,👀 {人}さんが {チーム} に {番号} のレビューを頼んだよ: {件名}
+pull_request.review_request_removed,送らない,チームの動き,レビューの依頼を取り消した,👀 {番号} の {相手}さんへのレビュー依頼が取り消されたよ: {件名}
+pull_request.assigned,送らない,チームの動き,PR の担当を決めた,🙋 {番号} の担当が {相手}さんになったよ: {件名}
+pull_request.unassigned,送らない,チームの動き,PR の担当を外した（GitHub だけ）,🙋 {相手}さんが {番号} の担当から外れたよ: {件名}
+pull_request.labeled,送らない,チームの動き,PR にラベルを付けた,🏷️ {番号} に「{ラベル}」が付いたよ: {件名}
+pull_request.unlabeled:one,送らない,チームの動き,PR のラベルを外した,🏷️ {番号} から「{ラベル}」が外れたよ: {件名}
+pull_request.milestoned,送らない,チームの動き,PR にマイルストーンを付けた,🎯 {番号} が「{マイルストーン}」に入ったよ: {件名}
+pull_request.demilestoned,送らない,チームの動き,PR のマイルストーンを外した,🎯 {番号} が「{マイルストーン}」から外れたよ: {件名}
+pull_request.auto_merge_enabled,送らない,チームの動き,自動マージをオンにした（GitHub だけ）,🤖 {番号} は条件がそろったら自動でマージされるよ: {件名}
+pull_request.auto_merge_disabled,送らない,チームの動き,自動マージをオフにした（GitHub だけ）,🤖 {番号} の自動マージが止まったよ: {件名}
+pull_request.enqueued,送らない,チームの動き,PR がマージ待ちの列に入った（GitHub だけ）,⏳ {番号} がマージ待ちに並んだよ: {件名}
+pull_request.dequeued,送らない,チームの動き,PR がマージ待ちの列から出た（GitHub だけ）,⏳ {番号} がマージ待ちから外れたよ: {件名}
+pull_request.locked,送らない,チームの動き,PR の会話を閉めた（GitHub だけ）,🔒 {番号} の会話が閉じられたよ: {件名}
+pull_request.unlocked,送らない,チームの動き,PR の会話を開けた（GitHub だけ）,🔓 {番号} でまた話せるようになったよ: {件名}
+merge_group.checks_requested,送らない,チームの動き,マージ待ちの列でチェックが始まった（GitHub だけ）,⏳ マージ前のチェックが始まったよ（{ブランチ}）
+pull_request_review.submitted:approved,送る,チームの動き,PR を承認した,✅ {人}さんが {番号} を承認したよ！ {件名}
+pull_request_review.submitted:changes_requested,送る,チームの動き,PR の修正を頼んだ,⚠️ {人}さんが {番号} の修正を頼んだよ: {件名}
+pull_request_review.submitted:commented,送る,チームの動き,レビューでコメントした,💬 {人}さんが {番号} をレビューしたよ: {件名}
+pull_request_review.edited,送らない,チームの動き,レビューの本文を直した（GitHub だけ）,✏️ {人}さんが {番号} のレビューを直したよ: {件名}
+pull_request_review.dismissed,送らない,チームの動き,レビューの結果を取り消した（GitHub だけ）,↩️ {番号} のレビューが取り消されたよ: {件名}
+pull_request_review_comment.created,送らない,チームの動き,コードの行にコメントした（GitHub だけ）,💬 {人}さんが {番号} のコードにコメントしたよ: {本文}
+pull_request_review_comment.edited,送らない,チームの動き,コードの行のコメントを直した（GitHub だけ）,✏️ {人}さんが {番号} のコードへのコメントを直したよ: {本文}
+pull_request_review_comment.deleted,送らない,チームの動き,コードの行のコメントを消した（GitHub だけ）,🗑️ {番号} のコードへのコメントが消えたよ: {件名}
+issues.opened,送る,チームの動き,Issue を作った,🎫 {人}さんが {番号} を作ったよ: {件名}
+issues.closed:completed,送る,チームの動き,Issue を完了にした,☑️ {番号} が完了したよ！ {件名}
+issues.closed:not_planned,送る,チームの動き,Issue を「対応しない」で閉じた（GitHub だけ）,🙅 {番号} は対応しないことになったよ: {件名}
+issues.closed:duplicate,送る,チームの動き,Issue を「重複」で閉じた（GitHub だけ）,👯 {番号} は重複で閉じられたよ: {件名}
+issues.reopened,送らない,チームの動き,Issue を開き直した,🎫 {人}さんが {番号} を開き直したよ: {件名}
+issues.edited:title,送らない,チームの動き,Issue の件名を変えた,✏️ {人}さんが {番号} の件名を変えたよ: {件名}
+issues.edited:body,送らない,チームの動き,Issue の本文を直した,✏️ {人}さんが {番号} の本文を直したよ: {件名}
+issues.assigned,送らない,チームの動き,Issue の担当を決めた,🙋 {番号} の担当が {相手}さんになったよ: {件名}
+issues.unassigned,送らない,チームの動き,Issue の担当を外した（GitHub だけ）,🙋 {相手}さんが {番号} の担当から外れたよ: {件名}
+issues.labeled,送らない,チームの動き,Issue にラベルを付けた,🏷️ {番号} に「{ラベル}」が付いたよ: {件名}
+issues.unlabeled:one,送らない,チームの動き,Issue のラベルを外した,🏷️ {番号} から「{ラベル}」が外れたよ: {件名}
+issues.milestoned,送らない,チームの動き,Issue にマイルストーンを付けた,🎯 {番号} が「{マイルストーン}」に入ったよ: {件名}
+issues.demilestoned,送らない,チームの動き,Issue のマイルストーンを外した,🎯 {番号} が「{マイルストーン}」から外れたよ: {件名}
+issues.deleted,送らない,チームの動き,Issue を削除した（GitHub だけ）,🗑️ {番号} が削除されたよ: {件名}
+issues.transferred,送らない,チームの動き,Issue を別のリポジトリへ移した（GitHub だけ）,📦 {番号} が {移動先} に引っ越したよ: {件名}
+issues.pinned,送らない,チームの動き,Issue をピン留めした（GitHub だけ）,📌 {番号} がピン留めされたよ: {件名}
+issues.unpinned,送らない,チームの動き,Issue のピン留めを外した（GitHub だけ）,📌 {番号} のピン留めが外れたよ: {件名}
+issues.locked,送らない,チームの動き,Issue の会話を閉めた（GitHub だけ）,🔒 {番号} の会話が閉じられたよ: {件名}
+issues.unlocked,送らない,チームの動き,Issue の会話を開けた（GitHub だけ）,🔓 {番号} でまた話せるようになったよ: {件名}
+issues.typed,送らない,チームの動き,Issue の種類を決めた（GitHub だけ）,🗂️ {番号} の種類が「{種類}」になったよ: {件名}
+issues.untyped,送らない,チームの動き,Issue の種類を外した（GitHub だけ）,🗂️ {番号} の種類が外れたよ: {件名}
+issues.field_added,送らない,チームの動き,Issue の項目に値を入れた（GitHub だけ）,🗂️ {番号} の「{項目}」が決まったよ: {件名}
+issues.field_removed,送らない,チームの動き,Issue の項目の値を消した（GitHub だけ）,🗂️ {番号} の「{項目}」が空になったよ: {件名}
+issues.status_changed,送らない,チームの動き,Issue の状態を変えた（GitHub だけ）,🗂️ {番号} が「{状態}」になったよ: {件名}
+issue_comment.created:issue,送る,チームの動き,Issue にコメントした,💬 {人}さんが {番号} にコメントしたよ: {本文}
+issue_comment.created:pr,送る,チームの動き,PR にコメントした,💬 {人}さんが {番号} にコメントしたよ: {本文}
+issue_comment.edited:issue,送らない,チームの動き,Issue のコメントを直した,✏️ {人}さんが {番号} のコメントを直したよ: {本文}
+issue_comment.edited:pr,送らない,チームの動き,PR のコメントを直した,✏️ {人}さんが {番号} のコメントを直したよ: {本文}
+issue_comment.deleted:issue,送らない,チームの動き,Issue のコメントを消した,🗑️ {番号} のコメントが消えたよ: {件名}
+issue_comment.deleted:pr,送らない,チームの動き,PR のコメントを消した,🗑️ {番号} のコメントが消えたよ: {件名}
+workflow_run.requested,送らない,チームの動き,自動処理が順番待ち,⏳ {処理}が順番を待ってるよ（{ブランチ}）
+workflow_run.in_progress,送らない,チームの動き,自動処理が始まった,🏃 {処理}が始まったよ（{ブランチ}）
+workflow_run.completed:success,送る,チームの動き,自動処理が成功した,✅ {処理}が成功したよ！（{ブランチ}）
+workflow_run.completed:failure,送る,チームの動き,自動処理が失敗した,❌ {処理}が失敗しちゃった…（{ブランチ}）
+workflow_run.completed:cancelled,送る,チームの動き,自動処理を途中で止めた,🛑 {処理}が止められたよ（{ブランチ}）
+workflow_run.completed:skipped,送らない,チームの動き,自動処理を飛ばした,⏭️ {処理}は飛ばされたよ（{ブランチ}）
+workflow_run.completed:timed_out,送る,チームの動き,自動処理が時間切れになった（GitHub だけ）,⌛ {処理}が時間切れになっちゃった…（{ブランチ}）
+workflow_run.completed:action_required,送る,チームの動き,自動処理が人の操作を待っている（GitHub だけ）,✋ {処理}が承認を待ってるよ（{ブランチ}）
+workflow_run.completed:startup_failure,送る,チームの動き,自動処理が始まる前に失敗した（GitHub だけ）,❌ {処理}が始められなかったよ…（{ブランチ}）
+workflow_run.completed:other,送らない,チームの動き,自動処理がそのほかの結果で終わった（GitHub だけ）,🏁 {処理}が終わったよ: {結果}（{ブランチ}）
+repository_dispatch,送らない,チームの動き,外のサービスから合図が来た（GitHub だけ）,📨 外から「{合図}」の合図が来たよ
+check_run.created,送らない,チームの動き,外のチェックが作られた（GitHub だけ）,🔎 チェック「{チェック}」が始まるよ（{ブランチ}）
+check_run.completed:success,送らない,チームの動き,外のチェックが通った（GitHub だけ）,✅ チェック「{チェック}」が通ったよ（{ブランチ}）
+check_run.completed:failure,送らない,チームの動き,外のチェックが落ちた（GitHub だけ）,❌ チェック「{チェック}」が落ちちゃった…（{ブランチ}）
+check_run.completed:other,送らない,チームの動き,外のチェックがそのほかの結果で終わった（GitHub だけ）,🏁 チェック「{チェック}」が終わったよ: {結果}（{ブランチ}）
+check_run.rerequested,送らない,チームの動き,外のチェックのやり直しを頼んだ（GitHub だけ）,🔁 チェック「{チェック}」をやり直すよ（{ブランチ}）
+check_run.requested_action,送らない,チームの動き,外のチェックのボタンを押した（GitHub だけ）,👆 チェック「{チェック}」の操作が頼まれたよ
+check_suite.completed:success,送らない,チームの動き,外のチェック一式が通った（GitHub だけ）,✅ チェックが全部通ったよ（{ブランチ}）
+check_suite.completed:failure,送らない,チームの動き,外のチェック一式に落ちた物がある（GitHub だけ）,❌ チェックに落ちた物があるよ…（{ブランチ}）
+check_suite.completed:other,送らない,チームの動き,外のチェック一式がそのほかの結果で終わった（GitHub だけ）,🏁 チェック一式が終わったよ: {結果}（{ブランチ}）
+status:success,送らない,チームの動き,コミットに「成功」の印が付いた（GitHub だけ）,✅ {コミット} の「{チェック}」が成功したよ
+status:failure,送らない,チームの動き,コミットに「失敗」の印が付いた（GitHub だけ）,❌ {コミット} の「{チェック}」が失敗しちゃった…
+status:error,送らない,チームの動き,コミットに「エラー」の印が付いた（GitHub だけ）,💥 {コミット} の「{チェック}」でエラーが出たよ
+status:pending,送らない,チームの動き,コミットに「待ち」の印が付いた（GitHub だけ）,⏳ {コミット} の「{チェック}」を待ってるよ
+release.created,送らない,チームの動き,リリースを作った（GitHub だけ）,🚀 リリース「{名前}」ができたよ
+release.published:release,送らない,チームの動き,リリースを公開した,🚀 「{名前}」がリリースされたよ！
+release.published:prerelease,送らない,チームの動き,先行版を公開した,🧪 先行版の「{名前}」が公開されたよ！
+release.released,送らない,チームの動き,正式版にした（GitHub だけ）,🚀 「{名前}」が正式版になったよ！
+release.prereleased,送らない,チームの動き,先行版にした（GitHub だけ）,🧪 「{名前}」が先行版になったよ
+release.edited,送らない,チームの動き,リリースの内容を直した,✏️ リリース「{名前}」が直されたよ
+release.unpublished,送らない,チームの動き,リリースの公開をやめた（GitHub だけ）,🙈 リリース「{名前}」の公開が止まったよ
+release.deleted,送らない,チームの動き,リリースを消した,🗑️ リリース「{名前}」が消えたよ
+registry_package.published,送らない,チームの動き,パッケージを公開した,📦 パッケージ「{名前}」が公開されたよ！
+registry_package.updated,送らない,チームの動き,パッケージを更新した（GitHub だけ）,📦 パッケージ「{名前}」が新しくなったよ
+registry_package.deleted,送らない,チームの動き,パッケージを消した（Gitea だけ）,🗑️ パッケージ「{名前}」が消えたよ
+deployment.created,送らない,チームの動き,配置を始めた（GitHub だけ）,🚚 {環境} への配置が始まるよ（{ブランチ}）
+deployment_status.created:success,送らない,チームの動き,配置が成功した（GitHub だけ）,✅ {環境} への配置ができたよ！
+deployment_status.created:failure,送らない,チームの動き,配置が失敗した（GitHub だけ）,❌ {環境} への配置が失敗しちゃった…
+deployment_status.created:in_progress,送らない,チームの動き,配置が進んでいる（GitHub だけ）,🏃 {環境} に配置してるよ: {状態}
+deployment_status.created:inactive,送らない,チームの動き,配置した物が使われなくなった（GitHub だけ）,💤 {環境} の古い配置が終わったよ
+page_build,送らない,チームの動き,公開ページを作り直した（GitHub だけ）,🌐 公開ページが作り直されたよ: {結果}
+milestone.created,送らない,チームの動き,マイルストーンを作った（GitHub だけ）,🎯 マイルストーン「{名前}」ができたよ
+milestone.opened,送らない,チームの動き,マイルストーンを開き直した（GitHub だけ）,🎯 マイルストーン「{名前}」がまた動き出したよ
+milestone.closed,送らない,チームの動き,マイルストーンを閉じた（GitHub だけ）,🏁 マイルストーン「{名前}」が終わったよ！
+milestone.edited,送らない,チームの動き,マイルストーンを直した（GitHub だけ）,✏️ マイルストーン「{名前}」が直されたよ
+milestone.deleted,送らない,チームの動き,マイルストーンを消した（GitHub だけ）,🗑️ マイルストーン「{名前}」が消えたよ
+label.created,送らない,チームの動き,ラベルを作った（GitHub だけ）,🏷️ ラベル「{名前}」ができたよ
+label.edited,送らない,チームの動き,ラベルを直した（GitHub だけ）,✏️ ラベル「{名前}」が直されたよ
+label.deleted,送らない,チームの動き,ラベルを消した（GitHub だけ）,🗑️ ラベル「{名前}」が消えたよ
+gollum:created,送らない,チームの動き,Wiki のページを作った,📖 {人}さんが Wiki に「{名前}」を書いたよ
+gollum:edited,送らない,チームの動き,Wiki のページを直した,✏️ {人}さんが Wiki の「{名前}」を直したよ
+gollum:deleted,送らない,チームの動き,Wiki のページを消した（Gitea だけ）,🗑️ Wiki の「{名前}」が消えたよ
+discussion.created,送らない,チームの動き,話題を作った（GitHub だけ）,🗣️ {人}さんが話題「{件名}」を始めたよ
+discussion.edited,送らない,チームの動き,話題を直した（GitHub だけ）,✏️ 話題「{件名}」が直されたよ
+discussion.deleted,送らない,チームの動き,話題を消した（GitHub だけ）,🗑️ 話題「{件名}」が消えたよ
+discussion.answered,送らない,チームの動き,話題に答えが決まった（GitHub だけ）,💡 「{件名}」に答えが出たよ！
+discussion.unanswered,送らない,チームの動き,話題の答えを取り消した（GitHub だけ）,↩️ 「{件名}」の答えが取り消されたよ
+discussion.category_changed,送らない,チームの動き,話題の分類を変えた（GitHub だけ）,🗂️ 「{件名}」の分類が変わったよ
+discussion.labeled,送らない,チームの動き,話題にラベルを付けた（GitHub だけ）,🏷️ 「{件名}」に「{ラベル}」が付いたよ
+discussion.unlabeled,送らない,チームの動き,話題のラベルを外した（GitHub だけ）,🏷️ 「{件名}」から「{ラベル}」が外れたよ
+discussion.pinned,送らない,チームの動き,話題をピン留めした（GitHub だけ）,📌 「{件名}」がピン留めされたよ
+discussion.unpinned,送らない,チームの動き,話題のピン留めを外した（GitHub だけ）,📌 「{件名}」のピン留めが外れたよ
+discussion.locked,送らない,チームの動き,話題の会話を閉めた（GitHub だけ）,🔒 「{件名}」の会話が閉じられたよ
+discussion.unlocked,送らない,チームの動き,話題の会話を開けた（GitHub だけ）,🔓 「{件名}」でまた話せるようになったよ
+discussion.transferred,送らない,チームの動き,話題を別のリポジトリへ移した（GitHub だけ）,📦 「{件名}」が {移動先} に引っ越したよ
+discussion_comment.created,送らない,チームの動き,話題にコメントした（GitHub だけ）,💬 {人}さんが「{件名}」にコメントしたよ: {本文}
+discussion_comment.edited,送らない,チームの動き,話題のコメントを直した（GitHub だけ）,✏️ {人}さんが「{件名}」のコメントを直したよ: {本文}
+discussion_comment.deleted,送らない,チームの動き,話題のコメントを消した（GitHub だけ）,🗑️ 「{件名}」のコメントが消えたよ
+fork,送らない,チームの動き,リポジトリをフォークした,🍴 {人}さんがフォークしたよ: {名前}
+watch.started,送らない,チームの動き,スターが付いた（GitHub だけ）,⭐ {人}さんがスターを付けてくれたよ！
+public,送らない,チームの動き,リポジトリを公開した（GitHub だけ）,🌏 このリポジトリが公開になったよ！
+branch_protection_rule.created,送らない,チームの動き,ブランチの守りを足した（GitHub だけ）,🛡️ {ブランチ} の守りが増えたよ
+branch_protection_rule.edited,送らない,チームの動き,ブランチの守りを変えた（GitHub だけ）,🛡️ {ブランチ} の守りが変わったよ
+branch_protection_rule.deleted,送らない,チームの動き,ブランチの守りを消した（GitHub だけ）,🛡️ {ブランチ} の守りが消えたよ

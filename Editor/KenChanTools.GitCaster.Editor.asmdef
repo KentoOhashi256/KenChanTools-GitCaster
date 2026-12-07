@@ -1,0 +1,16 @@
+{
+    "name": "KenChanTools.GitCaster.Editor",
+    "rootNamespace": "KenChanTools.GitCaster",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

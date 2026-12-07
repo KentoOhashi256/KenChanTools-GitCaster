@@ -1,0 +1,14 @@
+{
+  "name": "com.kenchantools.gitcaster",
+  "version": "0.1.0",
+  "displayName": "KenChanTools GitCaster",
+  "description": "GitHub・Gitea の出来事を、Discord へ日本語の1行で知らせる。設定は Unity の画面で行う。",
+  "unity": "6000.3",
+  "author": {
+    "name": "KentoOhashi256",
+    "url": "https://github.com/KentoOhashi256"
+  },
+  "license": "MIT",
+  "documentationUrl": "https://github.com/KentoOhashi256/KenChanTools-GitCaster#readme",
+  "licensesUrl": "https://github.com/KentoOhashi256/KenChanTools-GitCaster/blob/main/LICENSE.md"
+}

@@ -1,0 +1,296 @@
+.gc-root {
+    padding: 10px 14px 12px 14px;
+    flex-grow: 1;
+}
+
+.gc-scroll {
+    flex-grow: 1;
+}
+
+.gc-secondary {
+    color: #8C8C8C;
+}
+
+.gc-small {
+    font-size: 11px;
+}
+
+.gc-ok {
+    color: #6FCF5A;
+}
+
+.gc-error {
+    color: #E0806E;
+}
+
+.gc-link {
+    color: #5A9BE0;
+    cursor: link;
+    margin-left: 8px;
+}
+
+.gc-link:hover {
+    color: #7FB3EC;
+}
+
+.gc-dim {
+    opacity: 0.45;
+}
+
+.gc-row {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 4px;
+}
+
+.gc-step {
+    margin-top: 18px;
+}
+
+.gc-step-title {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.gc-step-title > Label.gc-title {
+    font-size: 14px;
+    -unity-font-style: bold;
+}
+
+.gc-check {
+    color: #6FCF5A;
+    -unity-font-style: bold;
+    font-size: 14px;
+    width: 18px;
+}
+
+.gc-section-title {
+    font-size: 13px;
+    -unity-font-style: bold;
+    margin-top: 16px;
+    margin-bottom: 4px;
+}
+
+.gc-label {
+    width: 130px;
+    min-width: 130px;
+}
+
+.gc-field {
+    flex-grow: 1;
+    margin-left: 0;
+}
+
+.gc-status {
+    margin-left: 8px;
+    min-width: 70px;
+}
+
+.gc-table {
+    border-width: 1px;
+    border-color: #232323;
+    background-color: #2E2E2E;
+    margin-top: 2px;
+}
+
+.gc-table-head {
+    flex-direction: row;
+    padding: 4px 6px;
+    border-bottom-width: 1px;
+    border-color: #232323;
+}
+
+.gc-table-row {
+    flex-direction: row;
+    align-items: center;
+    padding: 2px 4px;
+}
+
+.gc-col-login {
+    width: 30%;
+}
+
+.gc-col-name {
+    width: 25%;
+}
+
+.gc-col-id {
+    flex-grow: 1;
+}
+
+.gc-remove {
+    width: 22px;
+    height: 20px;
+    margin-left: 4px;
+}
+
+.gc-invalid > .unity-base-text-field__input {
+    border-color: #A8574A;
+}
+
+.gc-buttons {
+    flex-direction: row;
+    margin-top: 6px;
+}
+
+.gc-wide-button {
+    width: 300px;
+    height: 24px;
+    margin-left: 0;
+    margin-top: 4px;
+    -unity-text-align: middle-left;
+    padding-left: 10px;
+}
+
+.gc-footer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.gc-primary {
+    background-color: #3A79BB;
+    color: #FFFFFF;
+    height: 26px;
+    padding: 0 14px;
+    margin-left: 10px;
+}
+
+.gc-primary:hover {
+    background-color: #4A89CB;
+}
+
+.gc-primary:disabled {
+    opacity: 0.5;
+}
+
+.gc-tabs {
+    flex-direction: row;
+    margin-bottom: 8px;
+}
+
+.gc-tab {
+    margin: 0;
+    padding: 0 14px;
+    height: 24px;
+    border-radius: 0;
+    background-color: #2E2E2E;
+}
+
+.gc-tab--selected {
+    background-color: #4A4A4A;
+}
+
+.gc-notice {
+    flex-direction: row;
+    align-items: center;
+    background-color: #2E2E2E;
+    border-left-width: 3px;
+    border-color: #D9A13B;
+    padding: 6px 8px;
+    margin-bottom: 6px;
+}
+
+.gc-notice > Label {
+    flex-grow: 1;
+    white-space: normal;
+}
+
+.gc-hint {
+    margin-top: 6px;
+    padding: 6px 8px;
+    background-color: #2E2E2E;
+}
+
+.gc-member-line {
+    flex-direction: row;
+    align-items: center;
+    height: 22px;
+}
+
+.gc-member-line > Label {
+    flex-grow: 1;
+}
+
+.gc-toolbar {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.gc-filter {
+    margin: 0;
+    border-radius: 0;
+    height: 22px;
+    padding: 0 10px;
+    background-color: #2E2E2E;
+}
+
+.gc-filter--selected {
+    background-color: #4A4A4A;
+}
+
+.gc-search {
+    flex-grow: 1;
+    margin-left: 8px;
+    margin-right: 8px;
+    width: auto;
+}
+
+.gc-group {
+    background-color: #2E2E2E;
+    -unity-font-style: bold;
+    padding: 4px 8px;
+    margin-top: 8px;
+}
+
+.gc-event-row {
+    flex-direction: row;
+    align-items: center;
+    padding: 1px 4px;
+}
+
+.gc-event-row--selected {
+    background-color: #3E4A57;
+}
+
+.gc-event-name {
+    width: 230px;
+    min-width: 160px;
+    overflow: hidden;
+}
+
+.gc-event-text {
+    flex-grow: 1;
+}
+
+.gc-preview {
+    flex-direction: row;
+    align-items: center;
+    border-width: 1px;
+    border-color: #232323;
+    padding: 6px 8px;
+    margin-top: 8px;
+}
+
+.gc-preview > Label.gc-preview-text {
+    flex-grow: 1;
+    white-space: normal;
+    margin-left: 8px;
+}
+
+.gc-preview-tag {
+    background-color: #4A4A4A;
+    padding: 1px 6px;
+}
+
+/* 表が長くても、上下の帯は縮ませない */
+.gc-tabs,
+.gc-toolbar,
+.gc-notice,
+.gc-preview,
+.gc-footer {
+    flex-shrink: 0;
+}
